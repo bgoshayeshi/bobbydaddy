@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BobbyDaddy - Culinary Excellence Redefined</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;800&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    
+    <div class="loading-screen">
+        <div class="loading-content">
+            <h2 class="loading-text">BobbyDaddy</h2>
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo-wrapper">
+                    <div class="logo">
+                        <span class="logo-text">BD</span>
+                    </div>
+                    <div class="logo-name">
+                        <span class="logo-main">BobbyDaddy</span>
+                        <span class="logo-sub">EST. 2024</span>
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link" data-text="Home">Home</a></li>
+                    <li><a href="#menu" class="nav-link" data-text="Menu">Menu</a></li>
+                    <li><a href="#philosophy" class="nav-link" data-text="Philosophy">Philosophy</a></li>
+                    <li><a href="#experience" class="nav-link" data-text="Experience">Experience</a></li>
+                    <li><a href="#reserve" class="nav-link reserve-btn">Reserve Table</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-video">
+            <div class="video-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text-wrapper">
+                <span class="hero-label">MICHELIN ADJACENT</span>
+                <h1 class="hero-title">
+                    <span class="title-line">Where</span>
+                    <span class="title-line">Science</span>
+                    <span class="title-line">Meets</span>
+                    <span class="title-line accent">Sizzle</span>
+                </h1>
+                <p class="hero-description">
+                    A gastronomic revolution orchestrated by culinary scientists
+                </p>
+                <div class="hero-cta">
+                    <a href="#menu" class="btn-primary">
+                        <span>Discover Menu</span>
+                        <div class="btn-overlay"></div>
+                    </a>
+                    <a href="#experience" class="btn-secondary">
+                        <span>Watch Experience</span>
+                        <svg class="play-icon" viewBox="0 0 24 24">
+                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-text">Scroll</div>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">ARTISANAL CREATIONS</span>
+                <h2 class="section-title">
+                    <span class="title-word">Our</span>
+                    <span class="title-word">Signature</span>
+                    <span class="title-word">Masterpieces</span>
+                </h2>
+            </div>
+            
+            <div class="menu-showcase">
+                <div class="menu-card" data-dish="burger">
+                    <div class="card-number">01</div>
+                    <div class="card-image-wrapper">
+                        <div class="card-image burger-img"></div>
+                        <div class="image-reveal"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">The Burger</h3>
+                            <span class="card-price">$48</span>
+                        </div>
+                        <p class="card-subtitle">The Pinnacle of Burger Evolution</p>
+                        <p class="card-description">
+                            Half-pound wagyu beef, molecular apple spherification, 
+                            heirloom tomatoes, fermented pickle reduction. Each element 
+                            precisely calibrated for optimal flavor synthesis.
+                        </p>
+                        <div class="card-features">
+                            <div class="feature-tag">
+                                <span class="tag-label">Weight</span>
+                                <span class="tag-value">226g</span>
+                            </div>
+                            <div class="feature-tag">
+                                <span class="tag-label">Temp</span>
+                                <span class="tag-value">135°F</span>
+                            </div>
+                            <div class="feature-tag">
+                                <span class="tag-label">Ph Level</span>
+                                <span class="tag-value">5.4</span>
+                            </div>
+                        </div>
+                        <button class="card-cta">
+                            <span>Explore Details</span>
+                            <svg class="arrow-icon" viewBox="0 0 24 24">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-dish="bandari">
+                    <div class="card-number">02</div>
+                    <div class="card-image-wrapper">
+                        <div class="card-image bandari-img"></div>
+                        <div class="image-reveal"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <h3 class="card-title">Bandari</h3>
+                            <span class="card-price">$52</span>
+                        </div>
+                        <p class="card-subtitle">Persian Gastronomy Reimagined</p>
+                        <p class="card-description">
+                            Artisanal sausage infused with saffron essence, slow-caramelized 
+                            onion confit, tomato reduction with 10+ exotic spices. A transcendent 
+                            journey through ancient Persian flavors.
+                        </p>
+                        <div class="card-features">
+                            <div class="feature-tag">
+                                <span class="tag-label">Spices</span>
+                                <span class="tag-value">14</span>
+                            </div>
+                            <div class="feature-tag">
+                                <span class="tag-label">Saffron</span>
+                                <span class="tag-value">A+</span>
+                            </div>
+                            <div class="feature-tag">
+                                <span class="tag-label">Heat</span>
+                                <span class="tag-value">Med</span>
+                            </div>
+                        </div>
+                        <button class="card-cta">
+                            <span>Explore Details</span>
+                            <svg class="arrow-icon" viewBox="0 0 24 24">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="philosophy" class="philosophy">
+        <div class="philosophy-grid">
+            <div class="philosophy-content">
+                <span class="section-label">OUR PHILOSOPHY</span>
+                <h2 class="philosophy-title">
+                    Precision.<br>
+                    Passion.<br>
+                    <span class="highlight">Perfection.</span>
+                </h2>
+                <p class="philosophy-text">
+                    We're not just a restaurant. We're a collective of scientists, 
+                    doctors, and culinary artists who believe that every meal should 
+                    be a peer-reviewed masterpiece.
+                </p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-number" data-value="12">0</span>
+                        <span class="stat-label">PhD Chefs</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-value="100">0</span>
+                        <span class="stat-label">% Organic</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-value="47">0</span>
+                        <span class="stat-label">Patents Filed</span>
+                    </div>
+                </div>
+            </div>
+            <div class="philosophy-visual">
+                <div class="visual-container">
+                    <div class="floating-element element-1"></div>
+                    <div class="floating-element element-2"></div>
+                    <div class="floating-element element-3"></div>
+                    <div class="main-visual"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">THE EXPERIENCE</span>
+                <h2 class="section-title">
+                    <span class="title-word">Dining</span>
+                    <span class="title-word">Redefined</span>
+                </h2>
+            </div>
+            
+            <div class="experience-features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-bg"></div>
+                        <span class="icon-text">01</span>
+                    </div>
+                    <h3 class="feature-title">Laboratory Kitchen</h3>
+                    <p class="feature-description">
+                        Watch our PhD chefs conduct culinary experiments in our 
+                        open-concept laboratory kitchen with precision instruments.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-bg"></div>
+                        <span class="icon-text">02</span>
+                    </div>
+                    <h3 class="feature-title">Molecular Mixology</h3>
+                    <p class="feature-description">
+                        Beverages crafted using centrifuges, liquid nitrogen, 
+                        and other scientific apparatus for unprecedented flavors.
+                    </p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-bg"></div>
+                        <span class="icon-text">03</span>
+                    </div>
+                    <h3 class="feature-title">Sensory Analysis</h3>
+                    <p class="feature-description">
+                        Each dish undergoes rigorous testing for optimal 
+                        temperature, texture, and flavor compound balance.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reserve" class="reserve">
+        <div class="reserve-content">
+            <div class="reserve-info">
+                <span class="section-label">DOWNTOWN SAN DIEGO</span>
+                <h2 class="reserve-title">
+                    Reserve Your<br>
+                    <span class="highlight">Experiment</span>
+                </h2>
+                <p class="reserve-description">
+                    Join us for an unforgettable culinary journey where 
+                    each meal is a carefully controlled experiment in flavor.
+                </p>
+                <div class="hours-info">
+                    <div class="hours-group">
+                        <span class="hours-label">Lunch Service</span>
+                        <span class="hours-time">11:30 - 14:30</span>
+                    </div>
+                    <div class="hours-group">
+                        <span class="hours-label">Dinner Service</span>
+                        <span class="hours-time">17:00 - 23:00</span>
+                    </div>
+                </div>
+                <button class="reserve-button">
+                    <span>Make Reservation</span>
+                    <div class="button-bg"></div>
+                </button>
+            </div>
+            <div class="reserve-visual">
+                <div class="visual-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">BobbyDaddy</h3>
+                    <p class="footer-tagline">Where Science Meets Sizzle</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Experience</h4>
+                        <a href="#menu">Menu</a>
+                        <a href="#philosophy">Philosophy</a>
+                        <a href="#reserve">Reservations</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Connect</h4>
+                        <a href="#">Instagram</a>
+                        <a href="#">Press</a>
+                        <a href="#">Careers</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 BobbyDaddy. Peer-reviewed and approved.</p>
+                <p class="disclaimer">No lab coats were harmed in the making of these burgers.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
